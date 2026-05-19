@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitActive Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>🏆 FitActive Pro</h1>
+    <p>Sportuok. Tobulėk. Laimėk.</p>
+  </header>
+
+  <div class="card">
+    <h2>🔥 Kalorijų skaičiuoklė</h2>
+
+    <input type="number" id="weight" placeholder="Svoris (kg)">
+    
+    <select id="activity">
+      <option value="8">Bėgimas</option>
+      <option value="6">Dviratis</option>
+      <option value="5">Vaikščiojimas</option>
+      <option value="9">HIIT treniruotė</option>
+      <option value="7">Krepšinis</option>
+    </select>
+
+    <input type="number" id="minutes" placeholder="Laikas (min)">
+
+    <button onclick="calculateCalories()">Skaičiuoti</button>
+
+    <div id="result"></div>
+  </div>
+
+  <div class="card">
+    <h2>💪 XP ir lygiai</h2>
+    <p>Tavo XP: <span id="xp">0</span></p>
+    <p>Tavo lygis: <span id="level">1</span></p>
+
+    <button onclick="train()">Atlikau treniruotę</button>
+  </div>
+
+  <div class="card">
+    <h2>🧠 AI treneris</h2>
+    <button onclick="motivate()">Motyvuok mane</button>
+    <p id="coach"></p>
+  </div>
+
+  <div class="card">
+    <h2>👟 Dienos tikslai</h2>
+    <ul>
+      <li>🔥 2200 kcal</li>
+      <li>💧 2L vandens</li>
+      <li>🏃 60 min aktyvumo</li>
+      <li>😴 8 val miego</li>
+    </ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
